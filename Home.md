@@ -1,1 +1,1 @@
-Welcome to the Industry_Collaboration_Project wiki!
+Welcome to the Kabegami wiki!
